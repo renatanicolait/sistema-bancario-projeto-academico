@@ -34,13 +34,17 @@ sistema-bancario/
 └── .gitignore
 ```
 
+## Documentação
+
+- [Plano de evolução Backend](docs/roadmap-backend.md): roteiro das etapas planejadas para evoluir o projeto, desde a versão original em Python/POO até banco de dados, Django, API REST, testes e implantação.
+
 ## Como executar
 
 Clone o repositório, crie e ative o ambiente virtual e execute o arquivo principal:
 
 ```bash
 python -m venv .venv
-.venv\Scripts\activate
+.venv\\Scripts\\activate
 python main.py
 ```
 
